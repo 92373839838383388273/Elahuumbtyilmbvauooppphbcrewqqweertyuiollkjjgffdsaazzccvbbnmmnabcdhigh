@@ -47,7 +47,7 @@ game:GetService("ReplicatedStorage").RE["1RPNam1eColo1r"]:FireServer(unpack({
     Color3.fromRGB(255, 255, 0) -- Amarelo
 }))
 
-local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/92373839838383388273/Slamanokksskkskjj226742clubexxx_resenhaxxezz919290101028837337-/refs/heads/main/resenhaxx6742ezzbutpqpqpq-_-_-_sabor-_-.txt"))()
+local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/92373839838383388273/Elahuumbtyilmbvauooppphbcrewqqweertyuiollkjjgffdsaazzccvbbnmmnabcdhigh/refs/heads/main/Solyx_Library.txt"))()
 
 local Window = redzlib:MakeWindow({
 
